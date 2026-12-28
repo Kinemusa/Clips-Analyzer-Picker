@@ -1,0 +1,10 @@
+pydantic>=2.0
+python-dotenv
+requests
+yt-dlp
+youtube-transcript-api
+google-genai
+opencv-python<5.0.0
+Pillow
+faster-whisper
+pytest

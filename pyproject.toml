@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clips-analyzer-picker"
+version = "0.1.0"
+description = "Headless CLI video clipper with dual analysis modes, HyperFrames JSON handoff, and viral review memory."
+requires-python = ">=3.10"
+dependencies = [
+  "pydantic>=2.0",
+  "python-dotenv",
+  "requests",
+  "yt-dlp",
+  "youtube-transcript-api",
+  "google-genai",
+  "opencv-python<5.0.0",
+  "Pillow",
+  "faster-whisper",
+]
+
+[project.scripts]
+clips-analyzer-picker = "clips_hamcuu.cli:main"
+clips-hamcuu = "clips_hamcuu.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["clips_hamcuu*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

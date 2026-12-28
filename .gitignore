@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environments and local configuration
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+cookies.txt
+
+# Local caches and generated job artifacts
+.cache/
+cache/
+jobs/
+outputs/
+tmp/
+*.log
+*.mp4
+*.mkv
+*.wav
+*.m4a
+*.srt
+*.vtt
+
+# Font assets are not required for JSON-only output; retain locally
+assets/fonts/
+
+# Local review memory
+reviews/reviews.jsonl
+reviews/memory_summary.md
