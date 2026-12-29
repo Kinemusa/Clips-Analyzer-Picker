@@ -4,9 +4,9 @@ from __future__ import annotations
 
 from typing import Any, Literal
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, field_validator
 
-from clips_hamcuu.utils import SCHEMA_VERSION
+from clips_hamcuu.utils import SCHEMA_VERSION, parse_time_seconds
 
 
 class SourceInfo(BaseModel):
@@ -28,6 +28,11 @@ class DecomposeOptions(BaseModel):
     target_clip_count: int | None = None
     range_start: float | None = None
     range_end: float | None = None
+
+    @field_validator("range_start", "range_end", mode="before")
+    @classmethod
+    def _parse_range_time(cls, value: Any) -> float | None:
+        return None if value is None or value == "" else parse_time_seconds(value)
     focus_prompt: str | None = None
     whisper_model: str = "base"
     language: str = "auto"

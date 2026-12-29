@@ -27,3 +27,12 @@ def test_explicit_end_after_source_is_rejected():
 
 def test_format_timecode_rounds_milliseconds_with_carry():
     assert format_timecode(59.9996) == "00:01:00.000"
+
+
+def test_decompose_options_accepts_timecode_strings():
+    from clips_hamcuu.schemas import DecomposeOptions
+
+    opts = DecomposeOptions(range_start="00:05:00", range_end="00:15:00.500")
+    assert opts.range_start == 300.0
+    assert opts.range_end == 900.5
+

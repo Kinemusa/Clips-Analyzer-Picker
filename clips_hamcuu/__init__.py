@@ -1,3 +1,3 @@
-"""Clips-Hamcuu: headless CLI video clipper with HyperFrames handoff and review memory."""
+"""Clips Analyzer Picker: JSON-only video moment analyzer for HyperFrames handoff."""
 
-__version__ = "0.1.0"
+__version__ = "0.0.2"

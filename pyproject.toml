@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "clips-analyzer-picker"
-version = "0.1.0"
+version = "0.0.2"
 description = "Headless CLI video clipper with dual analysis modes, HyperFrames JSON handoff, and viral review memory."
 requires-python = ">=3.10"
 dependencies = [

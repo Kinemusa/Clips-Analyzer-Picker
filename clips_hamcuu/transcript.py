@@ -490,7 +490,7 @@ def decompose_source(
         src_info.duration_seconds, options.range_start, options.range_end,
         default_seconds=900, max_seconds=1800,
     )
-    options = options.model_copy(update={"range_start": range_start, "range_end": range_end, "max_whisper_seconds": 1800})
+    options = options.model_copy(update={"range_start": range_start, "range_end": range_end})
 
     tmp_dir = job_dir / "tmp"
     tmp_dir.mkdir(parents=True, exist_ok=True)
